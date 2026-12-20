@@ -8,4 +8,8 @@ CREATE TABLE depart (
     statut VARCHAR(15) NOT NULL DEFAULT 'PLANIFIE'
         CHECK (statut IN ('PLANIFIE', 'EN_COURS', 'TERMINE', 'ANNULE')),
     chauffeur_id BIGINT NOT NULL REFERENCES utilisateur(id)
+<<<<<<< HEAD
 );
+=======
+    );
+>>>>>>> feature/US01-auth-roles

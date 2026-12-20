@@ -7,4 +7,9 @@ spring:
     hibernate:
       ddl-auto: validate
   flyway:
+<<<<<<< HEAD
     enabled: true
+=======
+    enabled: true
+    
+>>>>>>> feature/US01-auth-roles
