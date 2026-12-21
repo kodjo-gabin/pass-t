@@ -4,9 +4,5 @@ CREATE TABLE utilisateur (
     courriel VARCHAR(150) NOT NULL UNIQUE,
     mot_de_passe_hache VARCHAR(100) NOT NULL,
     role VARCHAR(20) NOT NULL CHECK (role IN ('GESTIONNAIRE', 'CHAUFFEUR', 'VOYAGEUR')),
-<<<<<<< HEAD
     actif BOOLEAN NOT NULL DEFAULT TRUE
-=======
-    actif BOOLEAN NOT NULL DEFAULT TRUE,
->>>>>>> feature/US01-auth-roles
 );
