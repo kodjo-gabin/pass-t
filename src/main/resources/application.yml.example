@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/passt}
+    username: ${DB_USER:passt}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+<<<<<<< HEAD
+    enabled: true
+=======
+    enabled: true
+    
+>>>>>>> feature/US01-auth-roles
